@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>動画を見る</title>
+
+<style>
+body {
+  margin: 0;
+  background: #111;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container {
+  position: relative;
+  width: 90%;
+  max-width: 360px;
+}
+.container img {
+  width: 100%;
+  border-radius: 12px;
+}
+.play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 64px;
+  color: white;
+  background: rgba(0,0,0,0.6);
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+</style>
+</head>
+
+<body>
+<div class="container" onclick="go()">
+  <img src="thumbnail.jpg.jpg">
+  <div class="play">▶</div>
+</div>
+
+<script>
+function go() {
+  window.location.href = "https://lite.tiktok.com/t/ZSHEE1v8EJ6Ca-KIUo9/";
+}
+</script>
+</body>
+</html>
